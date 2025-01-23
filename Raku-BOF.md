@@ -1,3 +1,2 @@
 * Will Coleda
-* Matt Stuckwisch
-* Tom Browder
+* Matt Stuckwisc
