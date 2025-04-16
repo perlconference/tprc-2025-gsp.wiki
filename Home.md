@@ -13,10 +13,11 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 * [[Local Restaurants|Local-Restaurants]]
 * [[Fun Things to do in Greenville|Greenville-Activities]]
 * [[Family Night|Family-Night]]
+* [[Meet the Board|Meet-The-Board ]]
 
 ## Pre-Conference Activities
 
-* [[Arrival-dinner(s)-and-alternatives]]
+* [[Arrival Dinner and Alternatives|Arrival-dinner(s)-and-alternatives]]
 
 ## BOFs
 
