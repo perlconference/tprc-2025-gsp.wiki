@@ -16,9 +16,9 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 * [[Arrival Dinner and Alternatives|Arrival-dinner(s)-and-alternatives]]
 
 ## Past Wikis
-[2023 Wiki](/perlconference/tprc-2023-tor/wiki)
+* [2023 Wiki](/perlconference/tprc-2023-tor/wiki)
 
-[2024 Wiki](/perlconference/tprc-2024-las/wiki)
+* [2024 Wiki](/perlconference/tprc-2024-las/wiki)
 
 
 ## BOFs
