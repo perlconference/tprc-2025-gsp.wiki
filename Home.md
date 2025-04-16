@@ -13,6 +13,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 
 ## Pre-Conference Activities
 
+* [Local Map](https://www.google.com/maps/d/edit?mid=1BM9BOR-gl8ZJkCDOFLSwgi9Px5F0VOQ&usp=sharing)
 * [[Arrival Dinner and Alternatives|Arrival-dinner(s)-and-alternatives]]
 
 ## Past Wikis
