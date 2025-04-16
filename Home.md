@@ -1,7 +1,3 @@
-[2023 Wiki is HERE](/perlconference/tprc-2023-tor/wiki)
-
-[2024 Wiki is HERE](/perlconference/tprc-2024-las/wiki)
-
 This wiki is for planning things like social activities, BOFs, ad-hoc hackathons, and anything else that isn't an official part of the conference.
 
 * [TPRC 2025 Home Page](https://tprc.us/tprc-2025-gsp/)
@@ -18,6 +14,12 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 ## Pre-Conference Activities
 
 * [[Arrival Dinner and Alternatives|Arrival-dinner(s)-and-alternatives]]
+
+## Past Wikis
+[2023 Wiki](/perlconference/tprc-2023-tor/wiki)
+
+[2024 Wiki](/perlconference/tprc-2024-las/wiki)
+
 
 ## BOFs
 
