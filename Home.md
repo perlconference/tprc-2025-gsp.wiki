@@ -24,7 +24,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 BOF stands for Birds of a Feather. These are informal get-togethers planned by attendees and can be on any topic, technical or not. Just add a new page and describe your BOF. Make sure to say when and where you're meeting! And don't forget to email admin@perlconference.us if you want to be on the official schedule!
 
 * [[Raku BOF]]
-* [[Perl Mongeresses BOF]]
+* [[Mongeresses BOF]]
 * [[Game Night]]
 * [[Bad Movie Night]]
 * [[Ham Radio BOF]]
