@@ -1,6 +1,7 @@
 This wiki is for planning things like social activities, BOFs, ad-hoc hackathons, and anything else that isn't an official part of the conference.
 
 * [TPRC 2025 Home Page](https://tprc.us/tprc-2025-gsp/)
+* [Schedule](https://tprc.us/tprc-2025-gsp/schedule-2/)
 * [About Lightning Talks](https://tprc.us/lightning)
 * [[Conference FAQ]]
 * [[Links To Slides|Links-To-Slides]]
