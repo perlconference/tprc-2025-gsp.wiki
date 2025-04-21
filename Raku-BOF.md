@@ -1,2 +1,2 @@
 * Will Coleda
-* Matt Stuckwisc
+* Matt Stuckwisch
