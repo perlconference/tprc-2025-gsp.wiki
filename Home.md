@@ -33,6 +33,7 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 * [[Bad Movie Night]]
 * [[Ham Radio BOF]]
 * [[Neurodivergent BOF]]
+* [[Politics/Management of Migrating Projects from Perl BOF]]
 
 ## Post-Conference Activities
 
