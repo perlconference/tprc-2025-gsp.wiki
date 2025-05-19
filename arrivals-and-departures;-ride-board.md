@@ -1,6 +1,11 @@
 h3. June 26 
 
+* Makoto - Delta 4994 - 10:59AM
 * Todd Rinaldo - UA 6044 - 4:50PM
+
+h3. June 29
+
+* Makoto - Flixbus - 7:50PM
 
 h3. June 30
 
