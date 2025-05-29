@@ -1,8 +1,16 @@
-### Thu June 26 
+## Arrivals
+
+### Thu June 26
 
 * 10:59 - [DL4994](https://www.flightaware.com/live/flight/DAL4994) - Makoto 
 * 16:50 - [UA6044](https://www.flightaware.com/live/flight/UAL6044) - Todd Rinaldo
 * 20:26 - [AA5618](https://www.flightaware.com/live/flight/AAL5618) - R Geoffrey Avery
+
+### Fri June 27
+
+### Sat June 28
+
+## Departures
 
 ### Sun June 29
 
