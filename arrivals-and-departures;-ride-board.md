@@ -1,5 +1,8 @@
 ## Arrivals
 
+### Tue June 24
+
+* 18:01 - AA203, AA5984 - Abigail
 ### Thu June 26
 
 * 10:59 - [DL4994](https://www.flightaware.com/live/flight/DAL4994) - Makoto 
@@ -18,6 +21,7 @@
 
 ### Mon June 30
 
+* 12:25 - AA5539, AA220 - Abigail
 * 17:34 - [UA6046](https://www.flightaware.com/live/flight/UAL6046) - Todd Rinaldo
 * 19:16 - [AA5400](https://www.flightaware.com/live/flight/AAL5400) - R Geoffrey Avery
 
