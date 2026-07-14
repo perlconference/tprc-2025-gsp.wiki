@@ -1,7 +1,7 @@
 ## Day 1
 
 * 09:30 DBIx::Class is Effectively Dead (Chad Granum)
-* 10:30 Grouping: DECLASSIFIED (Bruce Gray)
+* 10:30 [Grouping: DECLASSIFIED (Bruce Gray)](https://speakerdeck.com/util/grouping-unclassified-tprc-2026)
 * 12:30 Refactoring LinkedList::Single with Object::Pad (Steven Lembark)
 * 13:30 Lessons Learned While Developing APIs (Michael McClennen)
 * 14:30 Board Update (Ruth Holloway)
@@ -16,7 +16,7 @@
 * 10:30 Text-Wrangling with Raku One-Liners (William Michels)
 * 11:00 What's new in Perl 5.44 (Karl Williamson)
 * 12:30 Making TPRC Happen (Sarah Gray)
-* 13:30 Raku Next Steps: Hyperbolic (Bruce Gray)
+* 13:30 [Raku Next Steps: Hyperbolic (Bruce Gray)](https://speakerdeck.com/util/raku-next-steps-hyperbolic)
 * 14:00 Regex Optimization from Hours to Seconds (Deven Corzine)
 * 15:00 Saving the Past, Futuristically (Benjamin McMahon)
 * 16:00 Fun with Red/Black Trees (Michael Conrad)
